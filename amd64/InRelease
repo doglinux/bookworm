@@ -9,35 +9,35 @@ Codename: bookworm
 Architectures: amd64
 Components: main
 Description: DebianDog repository
-Date: Wed, 28 Oct 2026 17:08:22 +0000
+Date: Fri, 13 Nov 2026 16:36:05 +0000
 MD5Sum:
- f9d536d649fb9adb38dd505e972b9115           521418 Packages
- bf857add6a130fbbca588e276f3ccc93           165317 Packages.gz
- 1263afab08dc6d3018466fd598d51efd              189 Release
- bf857add6a130fbbca588e276f3ccc93           165317 Translation-en.gz
+ 7d1ab3f7c01df160019c0d0df707b726           522546 Packages
+ 6688073d15474bd71b0aebe079da1349           165520 Packages.gz
+ 57ba350e627958f378ee6a29e5316d58              189 Release
+ 6688073d15474bd71b0aebe079da1349           165520 Translation-en.gz
 SHA1:
- 218bcbf36407ad41f56dee26252b859e9c190b80           521418 Packages
- 41f32e76da06b3e3492f9e66eeec6cb8f888c9a6           165317 Packages.gz
- d8917ab6dc2857dcca70927461ab5c3ba440671f              189 Release
- 41f32e76da06b3e3492f9e66eeec6cb8f888c9a6           165317 Translation-en.gz
+ 2d811f551e1d3edc8610f4f10329b31bc796e1b2           522546 Packages
+ 0e635125bd04d85f22d3235c79961d9fd7d6af9c           165520 Packages.gz
+ a5f167e1c8c3d4559f58ccc3c4b3ac5e7c370b2b              189 Release
+ 0e635125bd04d85f22d3235c79961d9fd7d6af9c           165520 Translation-en.gz
 SHA256:
- 2edb991ecf62a6eb0d87ee7ca1e265b880c9e16eb6ca4a49e5cd19f51de71054           521418 Packages
- 6ac99048cf15be6dece0a2b9f0fe6d5d7c343c9da7f069863528f3b1c0a9fa78           165317 Packages.gz
- d33320058eb0118df074c552a716ae42642d344ebe585f3aac648fd2555c6d77              189 Release
- 6ac99048cf15be6dece0a2b9f0fe6d5d7c343c9da7f069863528f3b1c0a9fa78           165317 Translation-en.gz
+ e47a6418168797bc7c8ef9f8193bd80795cf8504d563f55441d11e3c48482d4a           522546 Packages
+ bd961e4a5c1e76176b764bf2f1fec2607f27803fdd1e09659c16ac7a5bea96d8           165520 Packages.gz
+ a901520c2678eeb276bc98e9a47a65afc310fd1ac3b0d29ee75964ef4d759c65              189 Release
+ bd961e4a5c1e76176b764bf2f1fec2607f27803fdd1e09659c16ac7a5bea96d8           165520 Translation-en.gz
 SHA512:
- 3f5d875eff20067cb821ff76d4d88eb418a545f629e6520936132336e2def4c1d4ffee78cbdbecd3c45537b269c3eaac27d238fef1df994a54bb5d66cc2088c0           521418 Packages
- 8f353ec024acc59badfc5c663726d034d91a4f5552711304fd7ace7191bfc2cd5f48f5f5a91df4001955a8c8139bf832ae0c87baa79814b7d13629e92b812194           165317 Packages.gz
- f2bf0dd13acab57b636cdb627eb48afafad0840ff6569d07ab8426abba96d31191ddda2738f052999844e44c557c4e8511213b003de9fd1ffd49b1464709c0a0              189 Release
- 8f353ec024acc59badfc5c663726d034d91a4f5552711304fd7ace7191bfc2cd5f48f5f5a91df4001955a8c8139bf832ae0c87baa79814b7d13629e92b812194           165317 Translation-en.gz
+ 6abfc7df47d8268135d51b5e524532da30ff756ddb707269ae9e72ae3db7ab30a90584fc3bbc62d027daf69b44b2d4f9676992df72c0dd85f231f14ec01f93ae           522546 Packages
+ 8cf34d41612ba8f7c871bbf26d80b89dc8e1cc448f50b5ac8c31150387acbeefaabdd3808746db81f9a256d2d995081df541d573f1776aa208c749f17fda27aa           165520 Packages.gz
+ da1214219177c5cfcb88d190cfee12db596d83757317a24538e1441a9127a9ec1e80b07e3cb5788e0c30d5e529ed37616eedd7ce73e7ee6659bca8420008600e              189 Release
+ 8cf34d41612ba8f7c871bbf26d80b89dc8e1cc448f50b5ac8c31150387acbeefaabdd3808746db81f9a256d2d995081df541d573f1776aa208c749f17fda27aa           165520 Translation-en.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQEzBAEBCAAdFiEEEzvZDupk2V//eP5nrYe8en1zCB0FAmriLAYACgkQrYe8en1z
-CB3GOQgAt7XOv5kdjPk8CvEG/LKkqxhHB1LyF3Ov7XEudsAjWd+OJMHRRsI2cWoH
-8e5JtUwrksELwexJ75PMXd1RcHWbdVUi1H4ln9BOBtMgYgVSfIEQ8IL5Pff6gZKu
-RxaFsRofxKa5pUgnmXfqG33P6lULLCH2G5dHB7qBRolWHu7z+2rQT3jafOu2+MKk
-5v4EMsf4zMGM17dm8yn05k1I2RvWLpT9ZI5AYJAy3vhKgbXguNYsvCnFpsLl2BBI
-A+3YwfhcZv+BcPSS0zbF7BeHZpqPahmK/rhGAm+dmYAHhoLffTgzz+p8Ym+Lawzq
-jfROsa9m0/n26umR27w6e7zfdvpY9A==
-=Ig0p
+iQEzBAEBCAAdFiEEEzvZDupk2V//eP5nrYe8en1zCB0FAmr3PHUACgkQrYe8en1z
+CB3UZQf9G83qUhFtoXoivJ1VlaNDKAsEsC+ctpeBMm3MwwwoiHm0myeqvQm8gsTw
+KTNrGOpD0tQC/hWFosKnrRgLZJ+gbovHAUUIybxAy6l0KmFGidccMUrNTk1V5i6g
+yRl6tqOSF6UwsNUpVlYsEJ+Yq4mq+1ORXfLzikXvSBLk8IBTHcL5zmIRmlIZ4dnK
+WkApvL1Ike56LasaoIN7a/K8T4zIbm5CM9VFtvhEJoECd1UpOvJRe/+d2J+zs9QL
+9bFEcyjJLlEm16M2Fdd28GAHzpWGR2gHJDSP3XiZF7eoPNOacDd1JtKevPbGHH7R
+fbzkNfoCpjeutOKdwC2uhJoKt2hIbQ==
+=Gi1f
 -----END PGP SIGNATURE-----
